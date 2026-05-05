@@ -14,6 +14,13 @@
 }
 @font-face {
   font-family: "TT Firs Neue";
+  src: url("../fonts/TT Firs Neue Trial DemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TT Firs Neue";
   src: url("../fonts/TT Firs Neue Trial Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
@@ -70,6 +77,17 @@ select {
   font: inherit;
 }
 
+@keyframes demo-border-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
 body {
   font-family: "TT Firs Neue", Arial, sans-serif;
   color: white;
@@ -96,7 +114,7 @@ main .bg-container .hero {
   background-position: center;
   background-size: cover;
   background-size: 1428px 1285px;
-  background-position: right 0;
+  background-position: right 0 top 180px;
 }
 main .bg-container .hero__title {
   font-weight: 600;
@@ -140,9 +158,295 @@ main .bg-container .hero__additions__item p {
   font-size: 26px;
   max-width: 406px;
 }
+main .bg-container .hero__additions__item p span {
+  font-weight: 600;
+}
+@media (max-width: 2560px) {
+  main .bg-container .hero {
+    background-size: 1128px 985px;
+    background-position: right 0 top 190px;
+    padding-top: 180px;
+  }
+  main .bg-container .hero__title {
+    font-size: 122px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 72px;
+    max-width: 900px;
+  }
+  main .bg-container .hero__features {
+    max-width: 1128px;
+  }
+  main .bg-container .hero__features__item {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+}
+@media (max-width: 2240px) {
+  main .bg-container .hero {
+    background-size: 928px 885px;
+    background-position: right 0 top 200px;
+  }
+  main .bg-container .hero__title {
+    font-size: 112px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 62px;
+    max-width: 800px;
+  }
+  main .bg-container .hero__features {
+    max-width: 928px;
+  }
+  main .bg-container .hero__features__item {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+  main .bg-container .hero__additions__item {
+    gap: 20px;
+  }
+  main .bg-container .hero__additions__item p {
+    font-size: 22px;
+    max-width: 300px;
+  }
+}
+@media (max-width: 1920px) {
+  main .bg-container .hero {
+    background-size: 828px 785px;
+    background-position: right 0 top 220px;
+  }
+  main .bg-container .hero__title {
+    font-size: 102px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 52px;
+    max-width: 700px;
+  }
+  main .bg-container .hero__features {
+    max-width: 828px;
+  }
+  main .bg-container .hero__features__item {
+    font-size: 30px;
+    margin-bottom: 24px;
+  }
+  main .bg-container .hero__additions__item {
+    gap: 15px;
+  }
+  main .bg-container .hero__additions__item p {
+    font-size: 18px;
+    max-width: 250px;
+  }
+  main .bg-container .hero__additions__item img {
+    width: 100px;
+    height: 100px;
+  }
+}
+@media (max-width: 1664px) {
+  main .bg-container .hero {
+    background-size: 728px 685px;
+    background-position: right 0 top 220px;
+  }
+  main .bg-container .hero__title {
+    font-size: 92px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 42px;
+    max-width: 600px;
+  }
+  main .bg-container .hero__features {
+    max-width: 728px;
+    margin-bottom: 80px;
+  }
+  main .bg-container .hero__features__item {
+    margin-left: 30px;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  main .bg-container .hero__additions__item {
+    gap: 15px;
+  }
+  main .bg-container .hero__additions__item p {
+    font-size: 18px;
+    max-width: 250px;
+  }
+  main .bg-container .hero__additions__item img {
+    width: 100px;
+    height: 100px;
+  }
+}
+@media (max-width: 1440px) {
+  main .bg-container .hero {
+    background-size: 628px 585px;
+    background-position: right 0 top 120px;
+    padding-top: 120px;
+  }
+  main .bg-container .hero__title {
+    font-size: 72px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 32px;
+    max-width: 500px;
+    margin-bottom: 40px;
+  }
+  main .bg-container .hero__features {
+    max-width: 628px;
+    margin-bottom: 60px;
+  }
+  main .bg-container .hero__features__item {
+    margin-left: 20px;
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+  main .bg-container .hero__additions {
+    margin-bottom: 60px;
+  }
+  main .bg-container .hero__additions__item {
+    gap: 10px;
+  }
+  main .bg-container .hero__additions__item p {
+    font-size: 16px;
+    max-width: 200px;
+  }
+  main .bg-container .hero__additions__item img {
+    width: 80px;
+    height: 80px;
+  }
+}
+@media (max-width: 1280px) {
+  main .bg-container .hero {
+    background-size: 508px 465px;
+    background-position: right 0 top 100px;
+    padding: 0 76px;
+    padding-top: 100px;
+  }
+  main .bg-container .hero__title {
+    font-size: 62px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 32px;
+    max-width: 450px;
+    margin-bottom: 25px;
+  }
+  main .bg-container .hero__features {
+    max-width: 528px;
+    margin-bottom: 40px;
+    margin-left: 10px;
+  }
+  main .bg-container .hero__features__item {
+    margin-left: 15px;
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+  main .bg-container .hero__additions {
+    margin-bottom: 40px;
+  }
+  main .bg-container .hero__additions__item {
+    gap: 10px;
+  }
+  main .bg-container .hero__additions__item p {
+    font-size: 14px;
+    max-width: 180px;
+  }
+  main .bg-container .hero__additions__item img {
+    width: 60px;
+    height: 60px;
+  }
+}
+@media (max-width: 1024px) {
+  main .bg-container .hero {
+    background-size: 390px 390px;
+    background-position: right 0 top 90px;
+    padding: 0 66px;
+    padding-top: 80px;
+    margin-bottom: 40px;
+  }
+  main .bg-container .hero__title {
+    font-size: 52px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 24px;
+    max-width: 470px;
+  }
+  main .bg-container .hero__features {
+    max-width: 470px;
+  }
+  main .bg-container .hero__features__item {
+    margin-left: 10px;
+    font-size: 18px;
+    margin-bottom: 14px;
+  }
+}
+@media (max-width: 900px) {
+  main .bg-container .hero__title {
+    font-size: 42px;
+  }
+  main .bg-container .hero__subtitle {
+    max-width: 400px;
+  }
+  main .bg-container .hero__features {
+    max-width: 330px;
+  }
+}
+@media (max-width: 768px) {
+  main .bg-container .hero {
+    background-image: none;
+  }
+  main .bg-container .hero__subtitle {
+    max-width: 100%;
+  }
+  main .bg-container .hero__features {
+    max-width: 100%;
+  }
+  main .bg-container .hero__features__item {
+    margin-left: 10px;
+  }
+  main .bg-container .hero__additions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  main .bg-container .hero__additions__item {
+    gap: 10px;
+  }
+  main .bg-container .hero__additions__item p {
+    font-size: 14px;
+    max-width: 100%;
+  }
+  main .bg-container .hero__additions__item img {
+    width: 50px;
+    height: 50px;
+  }
+}
+@media (max-width: 576px) {
+  main .bg-container .hero {
+    padding: 0 42px;
+    padding-top: 60px;
+  }
+  main .bg-container .hero__title {
+    font-size: 32px;
+  }
+  main .bg-container .hero__subtitle {
+    font-size: 18px;
+  }
+  main .bg-container .hero__features__item {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  main .bg-container .hero__additions {
+    gap: 15px;
+  }
+  main .bg-container .hero__additions__item {
+    gap: 8px;
+  }
+  main .bg-container .hero__additions__item p {
+    font-size: 12px;
+  }
+  main .bg-container .hero__additions__item img {
+    width: 40px;
+    height: 40px;
+  }
+}
 main .showcase {
-  margin-top: 280px;
-  max-width: 2815px;
+  max-width: 2560px;
   margin: 0 auto;
   padding: 0 96px;
   background: #101828;
@@ -247,6 +551,61 @@ main .showcase .lightbox__close {
 }
 main .showcase .lightbox__close:hover {
   background: rgba(255, 255, 255, 0.2);
+}
+main .showcase__demo-btn {
+  display: block;
+  margin: 0 auto;
+  margin-top: 188px;
+  margin-bottom: 192px;
+  background: #166EFF;
+  background: linear-gradient(90deg, rgb(22, 110, 255) 0%, rgb(85, 82, 255) 100%);
+  position: relative;
+  color: white;
+  font-weight: 600;
+  font-size: 44px;
+  padding: 42px 74px;
+  border-radius: 44px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  isolation: isolate;
+}
+main .showcase__demo-btn::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: #166EFF;
+  background: linear-gradient(90deg, #166EFF 0%, #9933FF 100%);
+  background-size: 200% 200%;
+  opacity: 0;
+  z-index: -1;
+  transition: opacity 0.25s ease;
+}
+main .showcase__demo-btn::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: inherit;
+  background: #166EFF;
+  background: linear-gradient(90deg, rgb(22, 110, 255) 0%, rgb(85, 82, 255) 100%);
+  z-index: -1;
+  transition: background 0.25s ease;
+}
+main .showcase__demo-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 45px rgba(21, 94, 255, 0.35);
+}
+main .showcase__demo-btn:hover::before {
+  opacity: 1;
+  animation: demo-border-flow 2.5s linear infinite;
+}
+main .showcase__demo-btn:hover::after {
+  background: #0b0f16;
+}
+main .showcase__demo-btn:focus-visible {
+  outline: 3px solid rgba(154, 180, 254, 0.7);
+  outline-offset: 4px;
 }
 @media (max-width: 768px) {
   main .showcase {
