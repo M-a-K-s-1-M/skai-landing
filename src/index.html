@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKAI</title>
+    <link rel='stylesheet' href='./vendor/swiper-bundle.min.css'>
+    <link rel='stylesheet' type='text/css' media='screen' href='./css/main.css'>
+    <script src='./vendor/swiper-bundle.min.js' defer></script>
+    <script src='./js/script.js' defer></script>
+</head>
+
+<body>
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <h1 class="hero__title">SKAI Платформа</h1>
+
+                <h2 class="hero__subtitle">Единое окно для управления автопарком</h2>
+
+                <ul class="hero__features">
+                    <li class="hero__features__item">
+                        Платформа нового поколения, которая объединяет в одном окне телематику, AI-видеоаналитику,
+                        данные о транспорте, водителях и инцидентах
+                    </li>
+
+                    <li class="hero__features__item">
+                        Импортонезависимое ПО в Реестре Минцифры, соответствующее требованиям по ИБ и работе с ПДн
+                    </li>
+
+                    <li class="hero__features__item">
+                        Лучшие практики администрирования большого парка
+                    </li>
+                </ul>
+
+                <div class="hero__additions">
+                    <div class="hero__additions__item">
+                        <img src="./images/emblem-img.png" alt="Минцифры" class="hero__emblem">
+                        <p>SKAI включен в «Белые списки» Минцифры</p>
+                    </div>
+
+                    <div class="hero__additions__item">
+                        <img src="./images/20-years-img.png" alt="20 лет экспертизы" class="hero__20-years">
+                        <p>SKAI включен в «Белые списки» Минцифры</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase">
+            <div class="showcase__container">
+                <div class="showcase__header">
+                    <h2 class="showcase__title">Интерфейс в деталях</h2>
+                    <p class="showcase__text">
+                        Погрузитесь в ключевые экраны платформы. Перетаскивайте ленту и кликайте по боковым карточкам,
+                        чтобы вывести слайд в центр.
+                    </p>
+                </div>
+
+                <div class="showcase__slider swiper">
+                    <div class="showcase__track swiper-wrapper">
+                        <div class="showcase__slide swiper-slide">
+                            <div class="showcase__card">
+                                <img src="./images/map1-img.png" alt="Карта и телематика" class="showcase__image">
+                            </div>
+                        </div>
+
+                        <div class="showcase__slide swiper-slide">
+                            <div class="showcase__card">
+                                <img src="./images/map2-img.png" alt="Отчет по маршрутам" class="showcase__image">
+                            </div>
+                        </div>
+
+                        <div class="showcase__slide swiper-slide">
+                            <div class="showcase__card">
+                                <img src="./images/map3-img.png" alt="События и аналитика" class="showcase__image">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="lightbox" id="lightbox" aria-hidden="true">
+                <div class="lightbox__overlay" data-lightbox-close></div>
+                <div class="lightbox__content" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+                    <button class="lightbox__close" type="button" aria-label="Закрыть" data-lightbox-close>
+                        ✕
+                    </button>
+                    <img class="lightbox__image" alt="Просмотр изображения">
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>
