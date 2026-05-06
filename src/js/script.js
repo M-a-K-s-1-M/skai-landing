@@ -3,6 +3,42 @@ document.addEventListener("DOMContentLoaded", () => {
     const lightbox = document.getElementById("lightbox");
     const lightboxImage = lightbox ? lightbox.querySelector(".lightbox__image") : null;
 
+    const revealSelectors = [
+        ".hero",
+        ".hero__title",
+        ".hero__subtitle",
+        ".hero__features__item",
+        ".hero__additions__item",
+        ".showcase__slider",
+        ".showcase__demo-btn",
+    ];
+
+    const revealElements = document.querySelectorAll(revealSelectors.join(","));
+    revealElements.forEach((element, index) => {
+        element.classList.add("reveal");
+        element.style.transitionDelay = `${Math.min(index * 80, 600)}ms`;
+    });
+
+    if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
+
+                    entry.target.classList.add("reveal--visible");
+                    observer.unobserve(entry.target);
+                });
+            },
+            { threshold: 0.2 }
+        );
+
+        revealElements.forEach((element) => revealObserver.observe(element));
+    } else {
+        revealElements.forEach((element) => element.classList.add("reveal--visible"));
+    }
+
     if (!sliderEl || !window.Swiper) {
         return;
     }

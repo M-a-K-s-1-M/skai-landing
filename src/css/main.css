@@ -109,12 +109,28 @@ main .bg-container .hero {
   margin-bottom: 140px;
   padding: 0 96px;
   padding-top: 235px;
+  position: relative;
+}
+main .bg-container .hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   background-image: url("../images//pc-img.png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
   background-size: 1428px 1285px;
   background-position: right 0 top 180px;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  z-index: 0;
+}
+main .bg-container .hero > * {
+  position: relative;
+  z-index: 1;
+}
+main .bg-container .hero.reveal--visible::before {
+  opacity: 1;
 }
 main .bg-container .hero__title {
   font-weight: 600;
@@ -162,9 +178,11 @@ main .bg-container .hero__additions__item p span {
   font-weight: 600;
 }
 @media (max-width: 2560px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-size: 1128px 985px;
     background-position: right 0 top 190px;
+  }
+  main .bg-container .hero {
     padding-top: 180px;
   }
   main .bg-container .hero__title {
@@ -183,7 +201,7 @@ main .bg-container .hero__additions__item p span {
   }
 }
 @media (max-width: 2240px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-size: 928px 885px;
     background-position: right 0 top 200px;
   }
@@ -210,7 +228,7 @@ main .bg-container .hero__additions__item p span {
   }
 }
 @media (max-width: 1920px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-size: 828px 785px;
     background-position: right 0 top 220px;
   }
@@ -241,7 +259,7 @@ main .bg-container .hero__additions__item p span {
   }
 }
 @media (max-width: 1664px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-size: 728px 685px;
     background-position: right 0 top 220px;
   }
@@ -274,9 +292,11 @@ main .bg-container .hero__additions__item p span {
   }
 }
 @media (max-width: 1440px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-size: 628px 585px;
     background-position: right 0 top 120px;
+  }
+  main .bg-container .hero {
     padding-top: 120px;
   }
   main .bg-container .hero__title {
@@ -312,9 +332,11 @@ main .bg-container .hero__additions__item p span {
   }
 }
 @media (max-width: 1280px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-size: 508px 465px;
     background-position: right 0 top 100px;
+  }
+  main .bg-container .hero {
     padding: 0 76px;
     padding-top: 100px;
   }
@@ -352,9 +374,11 @@ main .bg-container .hero__additions__item p span {
   }
 }
 @media (max-width: 1024px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-size: 390px 390px;
     background-position: right 0 top 90px;
+  }
+  main .bg-container .hero {
     padding: 0 66px;
     padding-top: 80px;
     margin-bottom: 40px;
@@ -387,7 +411,7 @@ main .bg-container .hero__additions__item p span {
   }
 }
 @media (max-width: 768px) {
-  main .bg-container .hero {
+  main .bg-container .hero::before {
     background-image: none;
   }
   main .bg-container .hero__subtitle {
@@ -674,6 +698,25 @@ main .showcase__demo-btn:focus-visible {
     font-size: 20px;
     padding: 16px 28px;
     border-radius: 24px;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  will-change: opacity, transform;
+}
+
+.reveal--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none;
+    transform: none;
   }
 }
 

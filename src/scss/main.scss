@@ -122,12 +122,31 @@ main {
             margin-bottom: 140px;
             padding: 0 96px;
             padding-top: 235px;
-            background-image: url('../images//pc-img.png');
-            background-repeat: no-repeat;
-            background-position: center;
-            background-size: cover;
-            background-size: 1428px 1285px;
-            background-position: right 0 top 180px;
+            position: relative;
+
+            &::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background-image: url('../images//pc-img.png');
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: cover;
+                background-size: 1428px 1285px;
+                background-position: right 0 top 180px;
+                opacity: 0;
+                transition: opacity 0.8s ease;
+                z-index: 0;
+            }
+
+            &>* {
+                position: relative;
+                z-index: 1;
+            }
+
+            &.reveal--visible::before {
+                opacity: 1;
+            }
 
 
             &__title {
@@ -186,8 +205,11 @@ main {
             }
 
             @media (max-width: $bp-5xl) {
-                background-size: 1128px 985px;
-                background-position: right 0 top 190px;
+                &::before {
+                    background-size: 1128px 985px;
+                    background-position: right 0 top 190px;
+                }
+
                 padding-top: 180px;
 
                 &__title {
@@ -210,8 +232,10 @@ main {
             }
 
             @media (max-width: $bp-4xl) {
-                background-size: 928px 885px;
-                background-position: right 0 top 200px;
+                &::before {
+                    background-size: 928px 885px;
+                    background-position: right 0 top 200px;
+                }
 
                 &__title {
                     font-size: 112px;
@@ -245,8 +269,10 @@ main {
             }
 
             @media (max-width: $bp-3xl) {
-                background-size: 828px 785px;
-                background-position: right 0 top 220px;
+                &::before {
+                    background-size: 828px 785px;
+                    background-position: right 0 top 220px;
+                }
 
                 &__title {
                     font-size: 102px;
@@ -285,8 +311,10 @@ main {
             }
 
             @media (max-width: 1664px) {
-                background-size: 728px 685px;
-                background-position: right 0 top 220px;
+                &::before {
+                    background-size: 728px 685px;
+                    background-position: right 0 top 220px;
+                }
 
                 &__title {
                     font-size: 92px;
@@ -328,8 +356,11 @@ main {
             }
 
             @media (max-width: $bp-2xl) {
-                background-size: 628px 585px;
-                background-position: right 0 top 120px;
+                &::before {
+                    background-size: 628px 585px;
+                    background-position: right 0 top 120px;
+                }
+
                 padding-top: 120px;
 
                 &__title {
@@ -373,8 +404,11 @@ main {
             }
 
             @media (max-width: $bp-xl) {
-                background-size: 508px 465px;
-                background-position: right 0 top 100px;
+                &::before {
+                    background-size: 508px 465px;
+                    background-position: right 0 top 100px;
+                }
+
                 padding: 0 76px;
                 padding-top: 100px;
 
@@ -420,8 +454,11 @@ main {
             }
 
             @media (max-width: $bp-lg) {
-                background-size: 390px 390px;
-                background-position: right 0 top 90px;
+                &::before {
+                    background-size: 390px 390px;
+                    background-position: right 0 top 90px;
+                }
+
                 padding: 0 66px;
                 padding-top: 80px;
                 margin-bottom: 40px;
@@ -463,7 +500,9 @@ main {
             }
 
             @media (max-width: $bp-md ) {
-                background-image: none;
+                &::before {
+                    background-image: none;
+                }
 
                 &__subtitle {
                     max-width: 100%;
@@ -825,5 +864,24 @@ main {
             padding: 16px 28px;
             border-radius: 24px;
         }
+    }
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    will-change: opacity, transform;
+}
+
+.reveal--visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        transition: none;
+        transform: none;
     }
 }
