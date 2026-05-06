@@ -607,15 +607,73 @@ main .showcase__demo-btn:focus-visible {
   outline: 3px solid rgba(154, 180, 254, 0.7);
   outline-offset: 4px;
 }
+@media (max-width: 1024px) {
+  main .showcase {
+    padding: 0 48px;
+  }
+  main .showcase__slider {
+    height: clamp(300px, 62vw, 640px);
+    max-width: 1200px;
+  }
+  main .showcase__slide {
+    width: min(1200px, 90vw);
+  }
+  main .showcase__card {
+    border-radius: 20px;
+  }
+  main .showcase__demo-btn {
+    margin-top: 120px;
+    margin-bottom: 140px;
+    font-size: 32px;
+    padding: 28px 48px;
+    border-radius: 32px;
+  }
+}
 @media (max-width: 768px) {
   main .showcase {
     padding: 60px 0 80px;
   }
+  main .showcase__slider {
+    height: clamp(260px, 72vw, 520px);
+  }
   main .showcase__slide {
-    width: 85vw;
+    width: 90vw;
   }
   main .showcase__card {
     border-radius: 18px;
+  }
+  main .showcase__demo-btn {
+    margin-top: 80px;
+    margin-bottom: 100px;
+    font-size: 24px;
+    padding: 20px 36px;
+    border-radius: 28px;
+  }
+}
+@media (max-width: 576px) {
+  main .showcase {
+    padding: 40px 0 60px;
+  }
+  main .showcase__slider {
+    height: clamp(220px, 78vw, 420px);
+  }
+  main .showcase__slide {
+    width: 92vw;
+  }
+  main .lightbox__content {
+    width: 94vw;
+  }
+  main .lightbox__close {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+  main .showcase__demo-btn {
+    margin-top: 60px;
+    margin-bottom: 80px;
+    font-size: 20px;
+    padding: 16px 28px;
+    border-radius: 24px;
   }
 }
 
