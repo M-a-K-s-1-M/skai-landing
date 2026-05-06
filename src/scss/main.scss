@@ -1192,8 +1192,8 @@ main {
                 padding: 86px 104px 108px;
 
                 &__server-img {
-                    width: 1050px;
-                    height: 780px;
+                    width: 50%;
+                    height: auto;
                     top: 210px;
                 }
 
@@ -1203,6 +1203,7 @@ main {
 
                 &__description {
                     font-size: 38px;
+                    max-width: 900px;
                 }
 
                 &__subtitle {
@@ -1223,7 +1224,7 @@ main {
                 }
 
                 &__outcomes {
-                    gap: 250px;
+                    gap: 150px;
                     margin-bottom: 130px;
 
                     &__description {
@@ -1263,8 +1264,8 @@ main {
                 padding: 80px 96px 100px;
 
                 &__server-img {
-                    width: 980px;
-                    height: 720px;
+                    width: 50%;
+                    height: auto;
                     top: 200px;
                 }
 
@@ -1274,11 +1275,12 @@ main {
 
                 &__description {
                     font-size: 36px;
-                    max-width: 900px;
+                    max-width: 50%;
                 }
 
                 &__subtitle {
                     font-size: 46px;
+                    max-width: 50%;
                 }
 
                 &__solutions li {
@@ -1294,21 +1296,30 @@ main {
                     margin-bottom: 120px;
                 }
 
+
                 &__outcomes {
-                    gap: 220px;
+                    gap: 10%;
                     margin-bottom: 120px;
 
+                    li {
+                        img {
+                            width: 122px;
+                            height: 122px;
+                        }
+                    }
+
                     &__description {
-                        font-size: 44px;
+                        font-size: 40px;
+
+                        &__percentage {
+                            font-size: 160px;
+                        }
+
+                        &__procent {
+                            font-size: 80px;
+                        }
                     }
 
-                    &__percentage {
-                        font-size: 180px;
-                    }
-
-                    &__procent {
-                        font-size: 90px;
-                    }
                 }
 
                 &__benefits {
@@ -1335,9 +1346,11 @@ main {
                 padding: 72px 84px 96px;
 
                 &__server-img {
-                    width: 820px;
-                    height: 610px;
-                    top: 170px;
+                    // width: 820px;
+                    // height: 610px;
+                    width: 50%;
+                    height: auto;
+                    top: 290px;
                 }
 
                 &__title {
@@ -1367,19 +1380,26 @@ main {
                 }
 
                 &__outcomes {
-                    gap: 200px;
+                    gap: 10%;
                     margin-bottom: 110px;
+
+                    li {
+                        img {
+                            width: 110px;
+                            height: 110px;
+                        }
+                    }
 
                     &__description {
                         font-size: 40px;
-                    }
 
-                    &__percentage {
-                        font-size: 170px;
-                    }
+                        &__percentage {
+                            font-size: 140px;
+                        }
 
-                    &__procent {
-                        font-size: 84px;
+                        &__procent {
+                            font-size: 70px;
+                        }
                     }
                 }
 
@@ -1407,9 +1427,9 @@ main {
                 padding: 66px 76px 90px;
 
                 &__server-img {
-                    width: 720px;
-                    height: 530px;
-                    top: 150px;
+                    width: 50%;
+                    height: auto;
+                    top: 290px;
                 }
 
                 &__title {
@@ -1438,30 +1458,34 @@ main {
                 }
 
                 &__outcomes {
-                    gap: 170px;
+                    gap: 5%;
                     margin-bottom: 100px;
+                    justify-content: space-between;
 
                     li {
-                        max-width: 380px;
+                        max-width: 300px;
 
                         img {
-                            width: 132px;
-                            height: 132px;
+                            width: 100px;
+                            height: 100px;
                             top: -44px;
+                            right: 30px;
                         }
                     }
 
                     &__description {
-                        font-size: 38px;
+                        font-size: 34px;
+                        max-width: 300px;
+
+                        &__percentage {
+                            font-size: 130px;
+                        }
+
+                        &__procent {
+                            font-size: 65px;
+                        }
                     }
 
-                    &__percentage {
-                        font-size: 160px;
-                    }
-
-                    &__procent {
-                        font-size: 78px;
-                    }
                 }
 
                 &__benefits {
@@ -1497,9 +1521,9 @@ main {
                 padding: 64px 72px 90px;
 
                 &__server-img {
-                    width: 760px;
-                    height: 560px;
-                    top: 160px;
+                    width: 50%;
+                    height: auto;
+                    top: 45%;
                 }
 
                 &__title {
@@ -1529,30 +1553,33 @@ main {
                 }
 
                 &__outcomes {
-                    gap: 160px;
+                    gap: 40px;
                     margin-bottom: 100px;
+                    justify-content: space-around;
+                    flex-wrap: wrap;
 
                     li {
-                        max-width: 360px;
+                        max-width: 280px;
 
                         img {
-                            width: 120px;
-                            height: 120px;
+                            width: 90px;
+                            height: 90px;
                             top: -40px;
                         }
                     }
 
                     &__description {
-                        font-size: 36px;
+                        font-size: 30px;
+
+                        &__percentage {
+                            font-size: 100px;
+                        }
+
+                        &__procent {
+                            font-size: 50px;
+                        }
                     }
 
-                    &__percentage {
-                        font-size: 150px;
-                    }
-
-                    &__procent {
-                        font-size: 72px;
-                    }
 
                     &__disclaimer {
                         font-size: 20px;
@@ -1566,12 +1593,12 @@ main {
                         gap: 32px;
 
                         img {
-                            width: 96px;
-                            height: 96px;
+                            width: 80px;
+                            height: 80px;
                         }
 
                         p {
-                            font-size: 32px;
+                            font-size: 28px;
                         }
                     }
                 }
@@ -1592,9 +1619,9 @@ main {
                 padding: 56px 56px 80px;
 
                 &__server-img {
-                    width: 600px;
-                    height: 440px;
-                    top: 140px;
+                    width: 50%;
+                    height: auto;
+                    top: 45%;
                 }
 
                 &__title {
@@ -1623,12 +1650,14 @@ main {
                 }
 
                 &__outcomes {
-                    gap: 80px;
+                    gap: 50px;
                     margin-bottom: 90px;
-                    flex-wrap: wrap;
+                    display: flex;
+                    justify-content: space-around;
 
                     li {
-                        max-width: 320px;
+                        max-width: 300px;
+
                     }
                 }
 
@@ -1658,10 +1687,17 @@ main {
         @media (max-width: 900px) {
             &__results {
                 &__outcomes {
-                    gap: 60px;
+                    gap: 30px;
+                    row-gap: 50px;
+
+                    justify-content: center;
 
                     li {
-                        max-width: 100%;
+                        max-width: 360px;
+                    }
+
+                    &__description {
+                        max-width: 360px;
                     }
                 }
 
@@ -1713,13 +1749,15 @@ main {
                 }
 
                 &__outcomes {
-                    flex-direction: column;
-                    align-items: flex-start;
+                    // flex-direction: column;
+                    // align-items: flex-start;
                     gap: 60px;
                     margin-bottom: 80px;
 
+                    justify-content: start;
+
                     li {
-                        max-width: 100%;
+                        max-width: 400px;
 
                         img {
                             top: -30px;
@@ -1729,15 +1767,17 @@ main {
 
                     &__description {
                         font-size: 28px;
+                        max-width: 400px;
+
+                        &__percentage {
+                            font-size: 120px;
+                        }
+
+                        &__procent {
+                            font-size: 56px;
+                        }
                     }
 
-                    &__percentage {
-                        font-size: 120px;
-                    }
-
-                    &__procent {
-                        font-size: 56px;
-                    }
 
                     &__disclaimer {
                         font-size: 18px;
@@ -1804,23 +1844,29 @@ main {
                 &__outcomes {
                     gap: 44px;
 
-                    li img {
-                        width: 96px;
-                        height: 96px;
-                        top: -22px;
+                    li {
+                        max-width: 340px;
+
+                        img {
+                            width: 80px;
+                            height: 80px;
+                            top: -22px;
+                        }
                     }
 
                     &__description {
                         font-size: 22px;
+                        max-width: 360px;
+
+                        &__percentage {
+                            font-size: 96px;
+                        }
+
+                        &__procent {
+                            font-size: 44px;
+                        }
                     }
 
-                    &__percentage {
-                        font-size: 96px;
-                    }
-
-                    &__procent {
-                        font-size: 44px;
-                    }
                 }
 
                 &__benefits {

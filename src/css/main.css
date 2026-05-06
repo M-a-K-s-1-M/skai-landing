@@ -970,8 +970,8 @@ main .stats__demo-btn:focus-visible {
     padding: 86px 104px 108px;
   }
   main .stats__info__server-img {
-    width: 1050px;
-    height: 780px;
+    width: 50%;
+    height: auto;
     top: 210px;
   }
   main .stats__info__title {
@@ -979,6 +979,7 @@ main .stats__demo-btn:focus-visible {
   }
   main .stats__info__description {
     font-size: 38px;
+    max-width: 900px;
   }
   main .stats__info__subtitle {
     font-size: 48px;
@@ -994,7 +995,7 @@ main .stats__demo-btn:focus-visible {
     margin-bottom: 130px;
   }
   main .stats__results__outcomes {
-    gap: 250px;
+    gap: 150px;
     margin-bottom: 130px;
   }
   main .stats__results__outcomes__description {
@@ -1027,8 +1028,8 @@ main .stats__demo-btn:focus-visible {
     padding: 80px 96px 100px;
   }
   main .stats__info__server-img {
-    width: 980px;
-    height: 720px;
+    width: 50%;
+    height: auto;
     top: 200px;
   }
   main .stats__info__title {
@@ -1036,10 +1037,11 @@ main .stats__demo-btn:focus-visible {
   }
   main .stats__info__description {
     font-size: 36px;
-    max-width: 900px;
+    max-width: 50%;
   }
   main .stats__info__subtitle {
     font-size: 46px;
+    max-width: 50%;
   }
   main .stats__info__solutions li {
     font-size: 42px;
@@ -1052,17 +1054,21 @@ main .stats__demo-btn:focus-visible {
     margin-bottom: 120px;
   }
   main .stats__results__outcomes {
-    gap: 220px;
+    gap: 10%;
     margin-bottom: 120px;
   }
+  main .stats__results__outcomes li img {
+    width: 122px;
+    height: 122px;
+  }
   main .stats__results__outcomes__description {
-    font-size: 44px;
+    font-size: 40px;
   }
-  main .stats__results__outcomes__percentage {
-    font-size: 180px;
+  main .stats__results__outcomes__description__percentage {
+    font-size: 160px;
   }
-  main .stats__results__outcomes__procent {
-    font-size: 90px;
+  main .stats__results__outcomes__description__procent {
+    font-size: 80px;
   }
   main .stats__results__benefits {
     gap: 120px;
@@ -1085,9 +1091,9 @@ main .stats__demo-btn:focus-visible {
     padding: 72px 84px 96px;
   }
   main .stats__info__server-img {
-    width: 820px;
-    height: 610px;
-    top: 170px;
+    width: 50%;
+    height: auto;
+    top: 290px;
   }
   main .stats__info__title {
     font-size: 58px;
@@ -1110,17 +1116,21 @@ main .stats__demo-btn:focus-visible {
     margin-bottom: 110px;
   }
   main .stats__results__outcomes {
-    gap: 200px;
+    gap: 10%;
     margin-bottom: 110px;
+  }
+  main .stats__results__outcomes li img {
+    width: 110px;
+    height: 110px;
   }
   main .stats__results__outcomes__description {
     font-size: 40px;
   }
-  main .stats__results__outcomes__percentage {
-    font-size: 170px;
+  main .stats__results__outcomes__description__percentage {
+    font-size: 140px;
   }
-  main .stats__results__outcomes__procent {
-    font-size: 84px;
+  main .stats__results__outcomes__description__procent {
+    font-size: 70px;
   }
   main .stats__results__benefits {
     gap: 110px;
@@ -1143,9 +1153,9 @@ main .stats__demo-btn:focus-visible {
     padding: 66px 76px 90px;
   }
   main .stats__info__server-img {
-    width: 720px;
-    height: 530px;
-    top: 150px;
+    width: 50%;
+    height: auto;
+    top: 290px;
   }
   main .stats__info__title {
     font-size: 54px;
@@ -1167,25 +1177,28 @@ main .stats__demo-btn:focus-visible {
     margin-bottom: 100px;
   }
   main .stats__results__outcomes {
-    gap: 170px;
+    gap: 5%;
     margin-bottom: 100px;
+    justify-content: space-between;
   }
   main .stats__results__outcomes li {
-    max-width: 380px;
+    max-width: 300px;
   }
   main .stats__results__outcomes li img {
-    width: 132px;
-    height: 132px;
+    width: 100px;
+    height: 100px;
     top: -44px;
+    right: 30px;
   }
   main .stats__results__outcomes__description {
-    font-size: 38px;
+    font-size: 34px;
+    max-width: 300px;
   }
-  main .stats__results__outcomes__percentage {
-    font-size: 160px;
+  main .stats__results__outcomes__description__percentage {
+    font-size: 130px;
   }
-  main .stats__results__outcomes__procent {
-    font-size: 78px;
+  main .stats__results__outcomes__description__procent {
+    font-size: 65px;
   }
   main .stats__results__benefits {
     gap: 96px;
@@ -1215,9 +1228,9 @@ main .stats__demo-btn:focus-visible {
     padding: 64px 72px 90px;
   }
   main .stats__info__server-img {
-    width: 760px;
-    height: 560px;
-    top: 160px;
+    width: 50%;
+    height: auto;
+    top: 45%;
   }
   main .stats__info__title {
     font-size: 52px;
@@ -1240,25 +1253,27 @@ main .stats__demo-btn:focus-visible {
     margin-bottom: 100px;
   }
   main .stats__results__outcomes {
-    gap: 160px;
+    gap: 40px;
     margin-bottom: 100px;
+    justify-content: space-around;
+    flex-wrap: wrap;
   }
   main .stats__results__outcomes li {
-    max-width: 360px;
+    max-width: 280px;
   }
   main .stats__results__outcomes li img {
-    width: 120px;
-    height: 120px;
+    width: 90px;
+    height: 90px;
     top: -40px;
   }
   main .stats__results__outcomes__description {
-    font-size: 36px;
+    font-size: 30px;
   }
-  main .stats__results__outcomes__percentage {
-    font-size: 150px;
+  main .stats__results__outcomes__description__percentage {
+    font-size: 100px;
   }
-  main .stats__results__outcomes__procent {
-    font-size: 72px;
+  main .stats__results__outcomes__description__procent {
+    font-size: 50px;
   }
   main .stats__results__outcomes__disclaimer {
     font-size: 20px;
@@ -1270,11 +1285,11 @@ main .stats__demo-btn:focus-visible {
     gap: 32px;
   }
   main .stats__results__benefits__item img {
-    width: 96px;
-    height: 96px;
+    width: 80px;
+    height: 80px;
   }
   main .stats__results__benefits__item p {
-    font-size: 32px;
+    font-size: 28px;
   }
   main .stats__demo-btn {
     margin-top: 140px;
@@ -1291,9 +1306,9 @@ main .stats__demo-btn:focus-visible {
     padding: 56px 56px 80px;
   }
   main .stats__info__server-img {
-    width: 600px;
-    height: 440px;
-    top: 140px;
+    width: 50%;
+    height: auto;
+    top: 45%;
   }
   main .stats__info__title {
     font-size: 44px;
@@ -1315,12 +1330,13 @@ main .stats__demo-btn:focus-visible {
     margin-bottom: 80px;
   }
   main .stats__results__outcomes {
-    gap: 80px;
+    gap: 50px;
     margin-bottom: 90px;
-    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-around;
   }
   main .stats__results__outcomes li {
-    max-width: 320px;
+    max-width: 300px;
   }
   main .stats__results__benefits {
     flex-direction: column;
@@ -1342,10 +1358,15 @@ main .stats__demo-btn:focus-visible {
 }
 @media (max-width: 900px) {
   main .stats__results__outcomes {
-    gap: 60px;
+    gap: 30px;
+    row-gap: 50px;
+    justify-content: center;
   }
   main .stats__results__outcomes li {
-    max-width: 100%;
+    max-width: 360px;
+  }
+  main .stats__results__outcomes__description {
+    max-width: 360px;
   }
   main .stats__results__benefits__item p {
     font-size: 24px;
@@ -1383,13 +1404,12 @@ main .stats__demo-btn:focus-visible {
     margin-bottom: 60px;
   }
   main .stats__results__outcomes {
-    flex-direction: column;
-    align-items: flex-start;
     gap: 60px;
     margin-bottom: 80px;
+    justify-content: start;
   }
   main .stats__results__outcomes li {
-    max-width: 100%;
+    max-width: 400px;
   }
   main .stats__results__outcomes li img {
     top: -30px;
@@ -1397,11 +1417,12 @@ main .stats__demo-btn:focus-visible {
   }
   main .stats__results__outcomes__description {
     font-size: 28px;
+    max-width: 400px;
   }
-  main .stats__results__outcomes__percentage {
+  main .stats__results__outcomes__description__percentage {
     font-size: 120px;
   }
-  main .stats__results__outcomes__procent {
+  main .stats__results__outcomes__description__procent {
     font-size: 56px;
   }
   main .stats__results__outcomes__disclaimer {
@@ -1456,18 +1477,22 @@ main .stats__demo-btn:focus-visible {
   main .stats__results__outcomes {
     gap: 44px;
   }
+  main .stats__results__outcomes li {
+    max-width: 340px;
+  }
   main .stats__results__outcomes li img {
-    width: 96px;
-    height: 96px;
+    width: 80px;
+    height: 80px;
     top: -22px;
   }
   main .stats__results__outcomes__description {
     font-size: 22px;
+    max-width: 360px;
   }
-  main .stats__results__outcomes__percentage {
+  main .stats__results__outcomes__description__percentage {
     font-size: 96px;
   }
-  main .stats__results__outcomes__procent {
+  main .stats__results__outcomes__description__procent {
     font-size: 44px;
   }
   main .stats__results__benefits__item img {
