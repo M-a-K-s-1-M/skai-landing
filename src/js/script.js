@@ -11,6 +11,11 @@ document.addEventListener("DOMContentLoaded", () => {
         ".hero__additions__item",
         ".showcase__slider",
         ".showcase__demo-btn",
+        ".stats__info",
+        ".stats__results__title",
+        ".stats__results__outcomes li",
+        ".stats__results__benefits__item",
+        ".stats__demo-btn",
     ];
 
     const revealElements = document.querySelectorAll(revealSelectors.join(","));
@@ -37,6 +42,77 @@ document.addEventListener("DOMContentLoaded", () => {
         revealElements.forEach((element) => revealObserver.observe(element));
     } else {
         revealElements.forEach((element) => element.classList.add("reveal--visible"));
+    }
+
+    const counterElements = document.querySelectorAll(
+        ".stats__results__outcomes__description__percentage"
+    );
+    const counterDurationMs = 1700;
+
+    const animateCounter = (element) => {
+        const targetValue = Number(element.dataset.target || element.textContent.trim());
+        const startValue = Number(element.dataset.start || 0);
+
+        if (!Number.isFinite(targetValue)) {
+            return;
+        }
+
+        const numberNode = Array.from(element.childNodes).find(
+            (node) => node.nodeType === Node.TEXT_NODE
+        );
+
+        if (!numberNode) {
+            element.insertBefore(document.createTextNode(""), element.firstChild);
+        }
+
+        const textNode =
+            numberNode ||
+            Array.from(element.childNodes).find(
+                (node) => node.nodeType === Node.TEXT_NODE
+            );
+
+        const startTime = performance.now();
+
+        const step = (currentTime) => {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / counterDurationMs, 1);
+            const easedProgress =
+                progress < 0.5
+                    ? 2 * progress * progress
+                    : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+
+            const currentValue = Math.round(
+                startValue + (targetValue - startValue) * easedProgress
+            );
+
+            if (textNode) {
+                textNode.textContent = String(currentValue);
+            }
+
+            if (progress < 1) {
+                requestAnimationFrame(step);
+            }
+        };
+
+        requestAnimationFrame(step);
+    };
+
+    if ("IntersectionObserver" in window && counterElements.length > 0) {
+        const counterObserver = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
+
+                    animateCounter(entry.target);
+                    observer.unobserve(entry.target);
+                });
+            },
+            { threshold: 0.3 }
+        );
+
+        counterElements.forEach((element) => counterObserver.observe(element));
     }
 
     if (!sliderEl || !window.Swiper) {
