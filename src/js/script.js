@@ -18,6 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ".stats__demo-btn",
         ".platform__title",
         ".platform__features__item",
+        ".api__content",
     ];
 
     const revealElements = document.querySelectorAll(revealSelectors.join(","));

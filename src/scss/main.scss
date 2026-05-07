@@ -2438,6 +2438,77 @@ main {
             }
         }
     }
+
+    .api {
+        padding: 0 clamp(25px, 3vw, 96px);
+        max-width: $bp-6xl;
+        margin: 0 auto;
+        margin-bottom: clamp(100px, 20vw, 390px);
+
+        &__content {
+            padding: clamp(30px, 2vw, 114px) clamp(20px, 3vw, 122px);
+            background-color: #476DC74D;
+            border: 2px solid #476DC7;
+            border-radius: clamp(40px, 3vw, 80px);
+
+            display: grid;
+            grid-template-columns: 65% 35%;
+            gap: clamp(20px, 2vw, 100px);
+
+            &__description {
+
+                &__title {
+                    font-size: clamp(24px, 3vw, 92px);
+                    font-weight: 600;
+                    margin-bottom: clamp(20px, 2vw, 85px);
+                }
+
+                &__description {
+                    font-size: clamp(16px, 1.5vw, 46px);
+                    font-weight: 400;
+                    margin-bottom: clamp(20px, 2vw, 60px);
+
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+
+                    span {
+                        font-weight: 600;
+                    }
+                }
+            }
+
+            &__img-block {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                &__img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+
+        @media (max-width: $bp-md) {
+            &__content {
+                grid-template-columns: 1fr;
+
+                &__description {
+                    order: 2;
+                }
+
+                &__img-block {
+                    order: 1;
+
+                    &__img {
+                        width: clamp(200px, 30vw, 400px);
+                        height: auto;
+                    }
+                }
+            }
+        }
+    }
 }
 
 .reveal {
