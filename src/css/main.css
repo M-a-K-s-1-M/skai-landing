@@ -723,6 +723,7 @@ main .stats {
   margin: 0 auto;
   padding: 0 96px;
   border-radius: 80px;
+  margin-bottom: 300px;
 }
 main .stats__bg-wrapper {
   background-color: rgba(71, 109, 199, 0.3019607843);
@@ -1507,6 +1508,431 @@ main .stats__demo-btn:focus-visible {
     font-size: 20px;
     padding: 16px 28px;
     border-radius: 20px;
+  }
+}
+main .platform {
+  padding: 0 250px;
+  max-width: 2815px;
+  margin: 0 auto;
+  margin-bottom: 450px;
+}
+main .platform__title {
+  font-size: 92px;
+  font-weight: 600;
+  margin-bottom: 196px;
+}
+main .platform__features {
+  position: relative;
+  padding-bottom: 200px;
+}
+main .platform__features__item {
+  display: flex;
+  max-width: 2320px;
+  height: 746px;
+  margin: 0 auto;
+  border-radius: 80px;
+  border: 2px solid #476DC7;
+  margin-bottom: 200px;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+  will-change: transform;
+}
+main .platform__features__item--sticky {
+  position: sticky;
+  top: 120px;
+}
+main .platform__features__item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #101828;
+  z-index: 0;
+}
+main .platform__features__item:last-child {
+  margin-bottom: 0;
+}
+main .platform__features__item:nth-child(1) {
+  z-index: 5;
+}
+main .platform__features__item:nth-child(2) {
+  z-index: 6;
+}
+main .platform__features__item:nth-child(3) {
+  z-index: 7;
+}
+main .platform__features__item:nth-child(4) {
+  z-index: 8;
+}
+main .platform__features__item:nth-child(5) {
+  z-index: 9;
+}
+main .platform__features__item__description {
+  width: 75%;
+  padding: 112px 92px;
+  background-color: rgba(71, 109, 199, 0.3019607843);
+  border-right: 2px solid #476DC7;
+  position: relative;
+  z-index: 1;
+}
+main .platform__features__item__description__title {
+  font-weight: 500;
+  font-size: 68px;
+  color: #9AB4FE;
+  margin-bottom: 20px;
+}
+main .platform__features__item__description__subtitle {
+  font-weight: 500;
+  font-size: 41px;
+  color: #9AB4FE;
+  margin-bottom: 25px;
+}
+main .platform__features__item__description__list-title {
+  font-weight: 600;
+  font-size: 41px;
+  margin-bottom: 10px;
+}
+main .platform__features__item__description__content {
+  font-weight: 400;
+  font-size: 41px;
+}
+main .platform__features__item__description__content__highlight {
+  color: #9AB4FE;
+}
+main .platform__features__item__description__list {
+  list-style: disc;
+  margin-left: 40px;
+}
+main .platform__features__item__description__list__item {
+  font-weight: 400;
+  font-size: 41px;
+}
+main .platform__features__item__description__list__item__span {
+  font-weight: 600;
+}
+main .platform__features__item__img-block {
+  width: 25%;
+  background-color: #1a2746;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+main .platform__features__item__img-block:last-child {
+  background-color: #091a39;
+}
+@media (max-width: 2560px) {
+  main .platform {
+    padding: 0 220px;
+    margin-bottom: 400px;
+  }
+  main .platform__title {
+    font-size: 82px;
+    margin-bottom: 170px;
+  }
+  main .platform__features {
+    padding-bottom: 180px;
+  }
+  main .platform__features__item {
+    height: 680px;
+    border-radius: 72px;
+    margin-bottom: 180px;
+  }
+  main .platform__features__item__description {
+    padding: 100px 80px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 60px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 36px;
+  }
+}
+@media (max-width: 2240px) {
+  main .platform {
+    padding: 0 200px;
+    margin-bottom: 360px;
+  }
+  main .platform__title {
+    font-size: 76px;
+    margin-bottom: 150px;
+  }
+  main .platform__features {
+    padding-bottom: 160px;
+  }
+  main .platform__features__item {
+    height: 700px;
+    border-radius: 64px;
+    margin-bottom: 160px;
+  }
+  main .platform__features__item__description {
+    padding: 90px 70px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 56px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 34px;
+  }
+}
+@media (max-width: 1920px) {
+  main .platform {
+    padding: 0 160px;
+    margin-bottom: 320px;
+  }
+  main .platform__title {
+    font-size: 72px;
+    margin-bottom: 140px;
+  }
+  main .platform__features {
+    padding-bottom: 140px;
+  }
+  main .platform__features__item {
+    height: 770px;
+    border-radius: 64px;
+    margin-bottom: 140px;
+  }
+  main .platform__features__item__description {
+    padding: 60px 40px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 52px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 32px;
+  }
+}
+@media (max-width: 1440px) {
+  main .platform {
+    padding: 0 140px;
+    margin-bottom: 300px;
+  }
+  main .platform__title {
+    font-size: 64px;
+    margin-bottom: 120px;
+  }
+  main .platform__features {
+    padding-bottom: 140px;
+  }
+  main .platform__features__item {
+    flex-direction: column;
+    height: 1000px;
+    border-radius: 56px;
+    margin-bottom: 140px;
+  }
+  main .platform__features__item--sticky {
+    top: 90px;
+  }
+  main .platform__features__item__description, main .platform__features__item__img-block {
+    width: 100%;
+    height: 100%;
+  }
+  main .platform__features__item__img-block {
+    order: 1;
+  }
+  main .platform__features__item__description {
+    order: 2;
+  }
+  main .platform__features__item__description {
+    padding: 70px 56px;
+    border: none;
+    border-top: 2px solid #476DC7;
+  }
+  main .platform__features__item__description__title {
+    font-size: 48px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 30px;
+  }
+  main .platform__features__item__img-block {
+    padding: 40px 0;
+    height: fit-content;
+  }
+  main .platform__features__item__img-block__img {
+    width: 240px;
+    height: auto;
+  }
+}
+@media (max-width: 1280px) {
+  main .platform {
+    padding: 0 96px;
+    margin-bottom: 240px;
+  }
+  main .platform__title {
+    font-size: 54px;
+    margin-bottom: 100px;
+  }
+  main .platform__features {
+    padding-bottom: 120px;
+  }
+  main .platform__features__item {
+    height: 900px;
+    border-radius: 48px;
+    margin-bottom: 120px;
+  }
+  main .platform__features__item--sticky {
+    top: 80px;
+  }
+  main .platform__features__item__description {
+    padding: 56px 48px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 40px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 26px;
+  }
+  main .platform__features__item__img-block__img {
+    width: 200px;
+  }
+}
+@media (max-width: 1024px) {
+  main .platform {
+    padding: 0 56px;
+    margin-bottom: 200px;
+  }
+  main .platform__title {
+    font-size: 44px;
+    margin-bottom: 80px;
+  }
+  main .platform__features {
+    padding-bottom: 100px;
+  }
+  main .platform__features__item {
+    flex-direction: column;
+  }
+  main .platform__features__item--sticky {
+    top: 70px;
+  }
+  main .platform__features__item__description, main .platform__features__item__img-block {
+    width: 100%;
+  }
+  main .platform__features__item__description {
+    padding: 44px 40px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 34px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 22px;
+  }
+  main .platform__features__item__img-block {
+    padding: 30px 40px 40px;
+  }
+}
+@media (max-width: 768px) {
+  main .platform {
+    padding: 0 32px;
+    margin-bottom: 160px;
+  }
+  main .platform__title {
+    font-size: 34px;
+    margin-bottom: 60px;
+  }
+  main .platform__features {
+    padding-bottom: 80px;
+  }
+  main .platform__features__item {
+    border-radius: 36px;
+    margin-bottom: 90px;
+  }
+  main .platform__features__item--sticky {
+    top: 56px;
+  }
+  main .platform__features__item {
+    height: 470px;
+  }
+  main .platform__features__item__description {
+    padding: 36px 28px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 28px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 20px;
+  }
+  main .platform__features__item__img-block {
+    display: none;
+  }
+  main .platform__features__item__description {
+    border: none;
+  }
+}
+@media (max-width: 576px) {
+  main .platform {
+    padding: 0 20px;
+    margin-bottom: 120px;
+  }
+  main .platform__title {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+  main .platform__features {
+    padding-bottom: 60px;
+  }
+  main .platform__features__item {
+    border-radius: 28px;
+    margin-bottom: 70px;
+  }
+  main .platform__features__item--sticky {
+    top: 46px;
+  }
+  main .platform__features__item {
+    height: 450px;
+  }
+  main .platform__features__item__description {
+    padding: 28px 20px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 22px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 16px;
+  }
+  main .platform__features__item__img-block {
+    display: none;
+  }
+  main .platform__features__item__description {
+    border: none;
+  }
+}
+@media (max-width: 360px) {
+  main .platform {
+    padding: 0 16px;
+    margin-bottom: 100px;
+  }
+  main .platform__title {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+  main .platform__features {
+    padding-bottom: 40px;
+  }
+  main .platform__features__item {
+    border-radius: 20px;
+    margin-bottom: 50px;
+  }
+  main .platform__features__item--sticky {
+    top: 36px;
+  }
+  main .platform__features__item {
+    height: 400px;
+  }
+  main .platform__features__item__description {
+    padding: 20px 16px;
+  }
+  main .platform__features__item__description__title {
+    font-size: 18px;
+  }
+  main .platform__features__item__description__subtitle, main .platform__features__item__description__list-title, main .platform__features__item__description__content, main .platform__features__item__description__list__item {
+    font-size: 14px;
+  }
+  main .platform__features__item__img-block {
+    display: none;
+  }
+  main .platform__features__item__description {
+    border: none;
   }
 }
 

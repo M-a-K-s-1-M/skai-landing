@@ -16,6 +16,8 @@ document.addEventListener("DOMContentLoaded", () => {
         ".stats__results__outcomes li",
         ".stats__results__benefits__item",
         ".stats__demo-btn",
+        ".platform__title",
+        ".platform__features__item",
     ];
 
     const revealElements = document.querySelectorAll(revealSelectors.join(","));
@@ -113,6 +115,16 @@ document.addEventListener("DOMContentLoaded", () => {
         );
 
         counterElements.forEach((element) => counterObserver.observe(element));
+    }
+
+    const platformItems = Array.from(
+        document.querySelectorAll(".platform__features__item")
+    );
+
+    if (platformItems.length > 0) {
+        platformItems.forEach((item) =>
+            item.classList.add("platform__features__item--sticky")
+        );
     }
 
     if (!sliderEl || !window.Swiper) {
