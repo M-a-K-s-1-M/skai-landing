@@ -723,7 +723,7 @@ main .stats {
   margin: 0 auto;
   padding: 0 clamp(12px, 3vw, 96px);
   border-radius: clamp(40px, 4vw, 80px);
-  margin-bottom: clamp(80px, 5vw, 190px);
+  margin-bottom: clamp(80px, 10vw, 190px);
 }
 main .stats__bg-wrapper {
   background-color: rgba(71, 109, 199, 0.3019607843);
@@ -880,7 +880,7 @@ main .stats__results__benefits__item img:hover {
 }
 main .stats__results__benefits__item p {
   font-weight: 600;
-  font-size: clamp(16px, 2vw, 110px);
+  font-size: clamp(16px, 2vw, 60px);
 }
 main .stats__demo-btn {
   display: block;
