@@ -2911,6 +2911,161 @@ main {
         }
 
     }
+
+    .stack--wrapper {
+        padding: 0 clamp(16px, 3vw, 96px);
+        max-width: $bp-6xl;
+        margin: 0 auto;
+        margin-bottom: clamp(100px, 20vw, 250px);
+
+        .stack {
+            background: #476DC7;
+            background: linear-gradient(180deg, rgba(71, 109, 199, 0.8) 0%, rgba(24, 37, 64, 1) 100%);
+
+            border-radius: clamp(40px, 3vw, 80px);
+
+            &__info {
+                padding: 0 clamp(20px, 4vw, 122px);
+                border-radius: clamp(40px, 3vw, 80px);
+                background: #39579F;
+                background: linear-gradient(120deg, rgba(57, 87, 159, 0.8) 0%, rgba(0, 0, 0, 1) 100%);
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+
+                @media (max-width: $bp-sm) {
+                    grid-template-columns: 1fr;
+                }
+
+                &__content {
+                    padding: clamp(30px, 4vw, 138px) 0;
+
+                    &__title {
+                        font-size: clamp(24px, 3vw, 92px);
+                        font-weight: 600;
+                        margin-bottom: clamp(12px, 4vw, 100px);
+                    }
+
+                    &__description {
+                        font-size: clamp(18px, 2vw, 46px);
+                        font-weight: 500;
+                    }
+                }
+
+                &__img-block {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    &__img {
+                        width: clamp(200px, 40vw, 1300px);
+                        height: auto;
+                    }
+
+                    @media (max-width: $bp-sm) {
+                        display: none;
+                    }
+                }
+            }
+
+            &__features {
+                padding: clamp(30px, 4vw, 200px) clamp(20px, 4vw, 122px);
+
+                &__list {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: clamp(20px, 4vw, 100px);
+
+                    @media (max-width: $bp-md) {
+                        grid-template-columns: 1fr;
+                    }
+
+                    &__item {
+                        background-color: #4465B3;
+                        border-radius: clamp(16px, 2vw, 44px);
+                        padding: clamp(20px, 2vw, 76px) clamp(16px, 3vw, 56px);
+
+                        transition: background-color 0.3s ease;
+
+                        &:hover {
+                            background-color: #476DC7;
+                        }
+
+                        &__img-block {
+                            text-align: start;
+                            margin-bottom: clamp(12px, 3vw, 50px);
+
+                            &__img {
+                                width: clamp(36px, 5vw, 140px);
+                                height: clamp(36px, 5vw, 140px);
+                            }
+                        }
+
+                        &__title {
+                            font-size: clamp(18px, 2vw, 50px);
+                            font-weight: 600;
+                            margin-bottom: clamp(6px, 2vw, 30px);
+                        }
+
+                        &__description {
+                            font-size: clamp(16px, 1.5vw, 38px);
+                            font-weight: 400;
+
+                            span {
+                                font-weight: 600;
+                            }
+                        }
+                    }
+                }
+            }
+
+            &__support {
+                padding: 0 clamp(20px, 6vw, 194px);
+                padding-bottom: clamp(30px, 5vw, 136px);
+
+                &__title {
+                    font-size: clamp(16px, 2vw, 38px);
+                    font-weight: 600;
+                    margin-bottom: clamp(12px, 4vw, 70px);
+                }
+
+                &__list {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: clamp(20px, 4vw, 200px);
+
+                    width: fit-content;
+
+                    &__item {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        text-align: center;
+
+
+                        &__img-block {
+                            margin-bottom: clamp(10px, 3vw, 36px);
+
+                            &__img {
+                                width: clamp(100px, 10vw, 212px);
+                                height: auto;
+                            }
+
+                            .img-astra {
+                                width: clamp(120px, 15vw, 300px);
+                                height: auto;
+                            }
+                        }
+
+                        &__description {
+                            font-size: clamp(12px, 1vw, 26px);
+                            font-weight: 400;
+
+                        }
+                    }
+                }
+            }
+        }
+    }
 }
 
 .reveal {

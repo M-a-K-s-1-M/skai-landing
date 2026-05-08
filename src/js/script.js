@@ -22,9 +22,14 @@ document.addEventListener("DOMContentLoaded", () => {
         ".deployments__title",
         ".deployments__content",
         ".deployments__btn",
-        "data__title",
-        "data__description",
-        "data__item",
+        ".data__title",
+        ".data__description",
+        ".data__features__item",
+        ".data__features__item__img-block",
+        ".stack",
+        ".stack__info",
+        ".stack__features__list__item",
+        ".stack__support"
 
     ];
 
