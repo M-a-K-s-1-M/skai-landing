@@ -100,25 +100,30 @@
         <section class="stats">
             <div class="stats__bg-wrapper">
                 <div class="stats__info reveal">
-                    <img src="./images/server-img.png" alt="" class="stats__info__server-img">
 
-                    <h3 class="stats__info__title">Полный контроль над автопарком</h3>
+                    <div class="stats__info__wrapper">
+                        <h3 class="stats__info__title">Полный контроль над автопарком</h3>
 
-                    <p class="stats__info__description">
-                        Платформа SKAI <span>автоматизирует ручной труд</span>, устраняя разрозненность данных.
-                        Вместо десятков часов
-                        обработки — <span>готовые отчеты и скоринг водителей</span>.
-                    </p>
+                        <p class="stats__info__description">
+                            Платформа SKAI <span>автоматизирует ручной труд</span>, устраняя разрозненность данных.
+                            Вместо десятков часов
+                            обработки — <span>готовые отчеты и скоринг водителей</span>.
+                        </p>
 
-                    <h4 class="stats__info__subtitle">Единая платформа для решений:</h4>
+                        <h4 class="stats__info__subtitle">Единая платформа для решений:</h4>
 
-                    <ul class="stats__info__solutions">
-                        <li>Базовый мониторинг</li>
-                        <li>Контроль топлива</li>
-                        <li>Безопасное вождение</li>
-                        <li>Видеоаналитика</li>
-                        <li>Диспетчеризация</li>
-                    </ul>
+                        <ul class="stats__info__solutions">
+                            <li>Базовый мониторинг</li>
+                            <li>Контроль топлива</li>
+                            <li>Безопасное вождение</li>
+                            <li>Видеоаналитика</li>
+                            <li>Диспетчеризация</li>
+                        </ul>
+                    </div>
+
+                    <div class="stats__info__img-block">
+                        <img src="./images/server-img.png" alt="" class="stats__info__server-img">
+                    </div>
                 </div>
 
                 <div class="stats__results">
@@ -134,7 +139,7 @@
                                         data-target="76">76<span
                                             class="stats__results__outcomes__description__procent">%</span></span><br />
                                     снижение аварийности
-                                    на транспорте*</span></p>
+                                    на транспорте*</span></p>
                             <p class="stats__results__outcomes__disclaimer">* подтверждённые значения из кейсов клиентов
                             </p>
                         </li>
@@ -157,7 +162,7 @@
                                         data-target="93">93<span
                                             class="stats__results__outcomes__description__procent">%</span></span><br />
                                     меньше
-                                    нарушенийза 3 мес.*</span></p>
+                                    нарушений за 3 мес.*</span></p>
                             <p class="stats__results__outcomes__disclaimer">* подтверждённые значения из кейсов клиентов
                             </p>
                         </li>
@@ -712,11 +717,12 @@
                     <div class="form__consents">
                         <label class="form__consent">
                             <input class="form__radio" type="radio" name="consent" value="personal" checked>
-                            <span class="form__consent-text">Даю согласие на обработку персональных данных</span>
+                            <span class="form__consent-text">Даю согласие <span>на обработку персональных
+                                    данных</span></span>
                         </label>
                         <label class="form__consent">
                             <input class="form__radio" type="radio" name="consent" value="info">
-                            <span class="form__consent-text">Даю согласие на информирование</span>
+                            <span class="form__consent-text">Даю согласие <span>на информирование</span></span>
                         </label>
                     </div>
 
