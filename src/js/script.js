@@ -21,7 +21,11 @@ document.addEventListener("DOMContentLoaded", () => {
         ".api__content",
         ".deployments__title",
         ".deployments__content",
-        ".deployments__btn"
+        ".deployments__btn",
+        "data__title",
+        "data__description",
+        "data__item",
+
     ];
 
     const revealElements = document.querySelectorAll(revealSelectors.join(","));

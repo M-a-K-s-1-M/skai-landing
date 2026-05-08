@@ -2464,7 +2464,7 @@ main {
                 }
 
                 &__description {
-                    font-size: clamp(16px, 1.5vw, 46px);
+                    font-size: clamp(16px, 2vw, 46px);
                     font-weight: 400;
                     margin-bottom: clamp(20px, 2vw, 60px);
 
@@ -2751,6 +2751,165 @@ main {
                 outline-offset: 4px;
             }
         }
+    }
+
+    .data {
+        padding: 0 clamp(25px, 5vw, 246px);
+        max-width: $bp-6xl;
+        margin: 0 auto;
+        margin-bottom: clamp(100px, 20vw, 300px);
+
+        &__title {
+            font-size: clamp(24px, 3vw, 92px);
+            font-weight: 600;
+            margin-bottom: clamp(18px, 3vw, 46px);
+        }
+
+        &__description {
+            font-size: clamp(16px, 2.5vw, 46px);
+            font-weight: 400;
+            margin-bottom: clamp(60px, 5vw, 230px);
+
+            span {
+                font-weight: 600;
+            }
+        }
+
+        &__features {
+
+            &__item {
+                position: relative;
+                display: flex;
+                width: 100%;
+                align-items: stretch;
+                border-radius: clamp(18px, 3vw, 44px);
+                overflow: hidden;
+
+                border: 2px solid #166EFF;
+
+                &:first-child {
+                    border: 2px solid #657AAF;
+
+                    .data__features__item__description {
+                        background-color: #657AAF;
+                    }
+
+                    .data__features__item__advantages {
+                        grid-template-columns: 1fr;
+                        background-color: #333d58;
+
+                        &__list {
+                            width: 100%;
+                        }
+                    }
+                }
+
+                &:nth-of-type(2) {
+                    border: 2px solid #476DC7;
+
+                    .data__features__item__description {
+                        background-color: #476DC7;
+                    }
+
+                    .data__features__item__advantages {
+                        background-color: #243763;
+                    }
+                }
+
+                &__description {
+                    width: 70%;
+                    background-color: #166EFF;
+                    padding: clamp(20px, 3vw, 76px) clamp(20px, 4vw, 130px);
+                    height: auto;
+
+                    display: flex;
+                    align-items: center;
+
+                    &__text {
+                        font-size: clamp(18px, 2.2vw, 44px);
+                        font-weight: 400;
+                        max-width: 864px;
+
+                        span {
+                            font-weight: 600;
+                            font-size: clamp(18px, 2.2vw, 48px);
+                        }
+                    }
+                }
+
+                &__advantages {
+                    display: grid;
+                    grid-template-columns: 65% 35%;
+                    background-color: #0b3780;
+                    width: 100%;
+                    align-items: center;
+
+                    &__wrapper {
+                        padding: clamp(20px, 3vw, 76px) clamp(20px, 3vw, 130px);
+                    }
+
+                    &__title {
+                        font-size: clamp(16px, 2vw, 38px);
+                        font-weight: 400;
+                        margin-bottom: clamp(6px, 1vw, 12px);
+                    }
+
+                    &__list {
+                        list-style: disc;
+                        margin-left: clamp(20px, 3vw, 60px);
+                        margin-bottom: clamp(20px, 1vw, 60px);
+
+                        &__item {
+                            font-size: clamp(16px, 2vw, 38px);
+                            font-weight: 400;
+                            margin-bottom: clamp(2px, 1vw, 6px);
+
+                            &:last-child {
+                                margin-bottom: 0;
+                            }
+                        }
+                    }
+
+                    &__img {
+                        display: block;
+                        width: clamp(120px, 45vw, 400px);
+                        height: auto;
+                        margin: auto;
+
+                        @media (max-width: $bp-sm) {
+                            display: none;
+                        }
+                    }
+
+                    @media (max-width: $bp-sm) {
+                        grid-template-columns: 1fr;
+                    }
+                }
+
+                &__img-block {
+                    display: flex;
+                    padding: clamp(2px, 1.5vw, 20px) 0;
+                    justify-content: center;
+                    align-items: center;
+                    width: 100%;
+
+                    &__img {
+                        width: clamp(10px, 1vw, 30px);
+                        height: auto;
+                        margin: 0 auto;
+                    }
+                }
+
+                @media (max-width: $bp-md) {
+                    flex-direction: column;
+
+                    &__description {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+
     }
 }
 
