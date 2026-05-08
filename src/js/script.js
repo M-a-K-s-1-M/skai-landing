@@ -29,8 +29,11 @@ document.addEventListener("DOMContentLoaded", () => {
         ".stack",
         ".stack__info",
         ".stack__features__list__item",
-        ".stack__support"
-
+        ".stack__support",
+        ".form__card",
+        ".form__info",
+        ".form__fields",
+        ".form__submit"
     ];
 
     const revealElements = document.querySelectorAll(revealSelectors.join(","));

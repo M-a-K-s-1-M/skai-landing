@@ -675,9 +675,55 @@
 
                 </div>
             </div>
-
         </section>
 
+        <section class="form">
+            <div class="form__card">
+                <div class="form__info">
+                    <h2 class="form__title">
+                        Узнайте о продуктах, сервисах и возможностях SKAI платформы
+                    </h2>
+                    <p class="form__subtitle">
+                        Оставьте заявку и получите консультацию эксперта
+                    </p>
+                </div>
+
+                <form class="form__fields" action="#" method="post">
+                    <div class="form__grid">
+                        <label class="form__field">
+                            <input class="form__input" type="text" name="name" placeholder="Ваше имя" required>
+                        </label>
+                        <label class="form__field">
+                            <input class="form__input" type="email" name="email" placeholder="Email" required>
+                        </label>
+                        <label class="form__field">
+                            <input class="form__input" type="tel" name="phone" placeholder="Телефон" required>
+                        </label>
+                        <label class="form__field">
+                            <input class="form__input" type="text" name="company" placeholder="Компания">
+                        </label>
+                    </div>
+
+                    <label class="form__field form__field--full">
+                        <textarea class="form__textarea" name="message" rows="3"
+                            placeholder="Дополнительная информация о ваших потребностях"></textarea>
+                    </label>
+
+                    <div class="form__consents">
+                        <label class="form__consent">
+                            <input class="form__radio" type="radio" name="consent" value="personal" checked>
+                            <span class="form__consent-text">Даю согласие на обработку персональных данных</span>
+                        </label>
+                        <label class="form__consent">
+                            <input class="form__radio" type="radio" name="consent" value="info">
+                            <span class="form__consent-text">Даю согласие на информирование</span>
+                        </label>
+                    </div>
+
+                    <button class="form__submit" type="submit">ПОЛУЧИТЬ ДЕМО</button>
+                </form>
+            </div>
+        </section>
     </main>
 
 </body>
