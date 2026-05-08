@@ -19,6 +19,9 @@ document.addEventListener("DOMContentLoaded", () => {
         ".platform__title",
         ".platform__features__item",
         ".api__content",
+        ".deployments__title",
+        ".deployments__content",
+        ".deployments__btn"
     ];
 
     const revealElements = document.querySelectorAll(revealSelectors.join(","));
