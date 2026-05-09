@@ -593,7 +593,7 @@ main {
         &__slider {
             overflow: visible;
             padding: 10px 0 30px;
-            height: clamp(360px, 52vw, 829px);
+            height: clamp(360px, 70vw, 829px);
             max-width: 1600px;
             margin: 0 auto;
             width: 100%;
@@ -668,10 +668,13 @@ main {
         .lightbox__content {
             position: relative;
             z-index: 1;
-            width: min(1100px, 92vw);
-            border-radius: 22px;
-            background: #0a111c;
-            border: 1px solid rgba(255, 255, 255, 0.12);
+            width: 100%;
+            max-width: 1900px;
+            padding: clamp(10px, 3vw, 100px);
+
+
+            // background: #0a111c;
+            // border: 1px solid rgba(255, 255, 255, 0.12);
             overflow: hidden;
             box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
         }
@@ -680,48 +683,55 @@ main {
             display: block;
             width: 100%;
             height: auto;
+            max-height: 90vh;
+            object-fit: contain;
+            border-radius: clamp(10px, 3vw, 40px);
+
         }
 
         .lightbox__close {
             position: absolute;
             top: 12px;
             right: 12px;
-            width: 40px;
-            height: 40px;
+            width: clamp(28px, 2.8vw, 80px);
+            height: clamp(28px, 2.8vw, 80px);
             border-radius: 999px;
             border: none;
-            background: rgba(255, 255, 255, 0.12);
-            color: #f5f7fb;
-            font-size: 20px;
+            background: #166EFF;
+            color: #fff;
+            font-size: clamp(16px, 1.8vw, 40px);
             cursor: pointer;
+            transition: background 0.25s ease;
         }
 
         .lightbox__close:hover {
-            background: rgba(255, 255, 255, 0.2);
+            background: #0051d4;
+
         }
 
 
         &__demo-btn {
             display: block;
             margin: 0 auto;
-            margin-top: 188px;
-            margin-bottom: 192px;
+            font-size: clamp(14px, 3vw, 44px);
+            font-weight: 600;
+            padding: clamp(16px, 2vw, 42px) clamp(28px, 4vw, 74px);
+            border-radius: clamp(16px, 2vw, 44px);
 
             background: #166EFF;
             background: linear-gradient(90deg, rgba(22, 110, 255, 1) 0%, rgba(85, 82, 255, 1) 100%);
 
             position: relative;
             color: white;
-            font-weight: 600;
-            font-size: 44px;
 
-            padding: 42px 74px;
-            border-radius: 44px;
             border: none;
 
             cursor: pointer;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
             isolation: isolate;
+
+            margin-top: clamp(20px, 3vw, 60px);
+            margin-bottom: clamp(100px, 10vw, 300px);
 
             &::before {
                 content: "";
@@ -771,22 +781,6 @@ main {
                 outline: 3px solid rgba(154, 180, 254, 0.7);
                 outline-offset: 4px;
             }
-
-            @media (max-width: $bp-3xl) {
-                margin-top: 140px;
-                margin-bottom: 160px;
-                font-size: 36px;
-                padding: 32px 64px;
-                border-radius: 36px;
-            }
-
-            @media (max-width: $bp-xl) {
-                margin-top: 120px;
-                margin-bottom: 140px;
-                font-size: 32px;
-                padding: 28px 48px;
-                border-radius: 32px;
-            }
         }
     }
 
@@ -798,82 +792,58 @@ main {
 
         .showcase__slider {
             height: clamp(300px, 62vw, 640px);
-            max-width: 1200px;
+            // max-width: 1200px;
         }
 
         .showcase__slide {
-            width: min(1200px, 90vw);
+            // width: min(1200px, 90vw);
         }
 
         .showcase__card {
             border-radius: 20px;
-        }
-
-        .showcase__demo-btn {
-            margin-top: 120px;
-            margin-bottom: 140px;
-            font-size: 32px;
-            padding: 28px 48px;
-            border-radius: 32px;
         }
     }
 
 
     @media (max-width: $bp-md) {
         .showcase {
-            padding: 60px 0 80px;
+            padding: 60px 0 0;
         }
 
         .showcase__slider {
-            height: clamp(260px, 72vw, 520px);
+            // height: clamp(260px, 62vw, 520px);
         }
 
         .showcase__slide {
-            width: 90vw;
+            // width: 90vw;
         }
 
         .showcase__card {
             border-radius: 18px;
         }
-
-        .showcase__demo-btn {
-            margin-top: 80px;
-            margin-bottom: 100px;
-            font-size: 24px;
-            padding: 20px 36px;
-            border-radius: 28px;
-        }
     }
 
     @media (max-width: $bp-sm) {
         .showcase {
-            padding: 40px 0 60px;
+            padding: 40px 0 0;
         }
 
         .showcase__slider {
-            height: clamp(220px, 78vw, 420px);
+            // height: clamp(220px, 78vw, 420px);
         }
 
         .showcase__slide {
-            width: 92vw;
+            // width: 92vw;
         }
 
         .lightbox__content {
-            width: 94vw;
+            // width: 94vw;
         }
 
         .lightbox__close {
             width: 32px;
             height: 32px;
             font-size: 16px;
-        }
-
-        .showcase__demo-btn {
-            margin-top: 60px;
-            margin-bottom: 80px;
-            font-size: 20px;
-            padding: 16px 28px;
-            border-radius: 24px;
         }
     }
 
@@ -894,7 +864,7 @@ main {
         }
 
         &__info {
-            border-radius: clamp(40px, 3vw, 80px);
+            border-radius: clamp(20px, 3vw, 80px);
             padding: 0 clamp(26px, 3.5vw, 124px);
             padding-top: clamp(28px, 3.5vw, 126px);
             padding-bottom: clamp(28px, 3vw, 126px);
@@ -1049,23 +1019,32 @@ main {
                     align-items: center;
                     gap: clamp(20px, 3vw, 54px);
 
+
+                    position: relative;
+
                     img {
+                        position: absolute;
+                        left: 0;
                         width: clamp(30px, 5vw, 120px);
                         height: clamp(30px, 5vw, 120px);
                         border-radius: 100%;
                         transition: transform 0.3s ease, border 0.3s ease;
                         box-sizing: content-box;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
 
                         &:hover {
                             border-radius: 100%;
-                            border: 10px solid #166EFF33;
+                            border: clamp(4px, 0.5vw, 10px) solid #166EFF33;
                         }
 
                     }
 
                     p {
                         font-weight: 600;
-                        font-size: clamp(16px, 2vw, 60px);
+                        font-size: clamp(14px, 2vw, 60px);
+                        margin-left: clamp(40px, 6vw, 160px);
                     }
                 }
             }
@@ -1074,23 +1053,24 @@ main {
         &__demo-btn {
             display: block;
             margin: 0 auto;
-            margin-top: clamp(60px, 8vw, 140px);
+            font-size: clamp(14px, 3vw, 44px);
+            font-weight: 600;
+            padding: clamp(16px, 2vw, 42px) clamp(28px, 4vw, 74px);
+            border-radius: clamp(16px, 2vw, 44px);
 
             background: #166EFF;
             background: linear-gradient(90deg, rgba(22, 110, 255, 1) 0%, rgba(85, 82, 255, 1) 100%);
 
             position: relative;
             color: white;
-            font-weight: 600;
-            font-size: clamp(14px, 3vw, 44px);
 
-            padding: clamp(16px, 2vw, 42px) clamp(28px, 4vw, 74px);
-            border-radius: clamp(16px, 2vw, 44px);
             border: none;
 
             cursor: pointer;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
             isolation: isolate;
+
+            margin-top: clamp(20px, 8vw, 120px);
 
             &::before {
                 content: "";
@@ -2572,9 +2552,6 @@ main {
         margin: 0 auto;
         margin-bottom: clamp(100px, 10vw, 300px);
 
-
-
-
         &__title {
             font-weight: 600;
             font-size: clamp(24px, 3vw, 92px);
@@ -2590,7 +2567,7 @@ main {
             gap: clamp(20px, 2vw, 100px);
             justify-content: space-around;
             flex-wrap: wrap;
-            margin-bottom: clamp(80px, 10vw, 280px);
+            margin-bottom: clamp(40px, 8vw, 280px);
 
             &__item {
                 position: relative;
@@ -2743,10 +2720,10 @@ main {
         &__btn {
             display: block;
             margin: 0 auto;
-            font-size: clamp(20px, 2vw, 44px);
+            font-size: clamp(14px, 3vw, 44px);
             font-weight: 600;
-            padding: clamp(16px, 1.5vw, 44px) clamp(30px, 3vw, 74px);
-            border-radius: clamp(22px, 3vw, 44px);
+            padding: clamp(16px, 2vw, 42px) clamp(28px, 4vw, 74px);
+            border-radius: clamp(16px, 2vw, 44px);
 
             background: #166EFF;
             background: linear-gradient(90deg, rgba(22, 110, 255, 1) 0%, rgba(85, 82, 255, 1) 100%);
